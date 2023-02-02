@@ -1,6 +1,6 @@
 
 **SDA**  
-The Serial data line (SDA) pins are used by the I2C module to control the I2c bus line. 
+The Serial data line (SDA) pins are used by the I2C module to control the I2C bus line. 
 
 
 **SCL**  
@@ -12,7 +12,7 @@ SCL Signal is an explicit clock signal on which the communication synchronizes a
 
 **Note:**
  
-That Both the SDA and SCL inputs and outputs must be defined. must be assigned to the same pins. 
+Both the SDA and SCL inputs and outputs must be defined. must be assigned to the same pins. 
 
 
 
@@ -31,7 +31,7 @@ When the master device has completed its communication, it releases the SCL high
 ***
 
   
-I2C -Protocal - **Logicl ones and zeros**  
+I2C -Protocol - **Logical ones and zeros**  
 
 I2C uses a sequence of ones and zeros for its serial communication. SDA is used for the data bits while SCL is the serial clock that times the bit sequence.   
 A **logical one** is sent when the SDA releases the line, allowing the pull-up resistor to pull the line to a high level.  
@@ -61,7 +61,7 @@ I2C - Protocol - **Timing Diagram**
 
 ***
 
-I2C - Protocal - **Timing Diagram with Start Condition** 
+I2C - Protocol - **Timing Diagram with Start Condition** 
 
 At the beginning of the address frame, the master device initiates a START condition. First, the master device pulls SDA low, and then it pulls SCL low for the START. This allows the master device to claim the bus without contention from other master devices on the bus.  
 
