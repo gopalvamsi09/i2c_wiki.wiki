@@ -69,7 +69,6 @@ At the beginning of the address frame, the master device initiates a START condi
 
 ![start_condition](https://user-images.githubusercontent.com/106074838/215314900-fb31f8a2-32a7-4b0f-b504-e6cfac15f77e.png)
   
-  
 
          fig:4  for the Timing Diagram with Start Conditions 
 
@@ -82,7 +81,7 @@ Each I2C slave device has an associated I2C address. When the master device want
   
 ![Untitled Diagram drawio (25)](https://user-images.githubusercontent.com/106074838/215315901-c572b600-b9f8-4ef6-b960-85eb4b15092f.png)
 
-  fig:5  for the Timing Diagram with Address Frame
+     fig:5  for the Timing Diagram with Address Frame
 
 ***
 
@@ -107,8 +106,6 @@ After any byte of communication between the master device and the slave device, 
 
   
 ![addr_ack](https://user-images.githubusercontent.com/106074838/215314764-3ef49584-93b7-4530-be09-bb6529c9b045.png)
-
-  
   
       fig:7  for the Timing Diagram With Address ACK
   
@@ -122,8 +119,6 @@ The address frame is followed by one or more data frames. These frames are sent 
   
   
 ![data_frame](https://user-images.githubusercontent.com/106074838/215314838-27075850-4b5d-48fa-8b0d-11b1c29f9e9e.png)
-
-
 
        fig:8  for the Timing Diagram With Data Frame  
   
@@ -155,7 +150,6 @@ This is the basic setup for any I2C communication between the master device and 
   
 ![data_frame_stop](https://user-images.githubusercontent.com/106074838/215314854-015f69aa-cb76-4182-b1d0-049c0dd9202d.png)
  
-  
             fig:10  for the Timing Diagram with STOP  
 
   
